@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Morgan Winton, ND",
+  "description": "A modern and engaging clinic website for Dr. Morgan Winton, ND, with clinical focus details, therapies, interactive wellness consultation, and booking inquiries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
